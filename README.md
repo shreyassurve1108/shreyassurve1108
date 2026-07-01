@@ -60,8 +60,6 @@ Data Analytics, Machine Learning, and AI Applications.
 
 📈 Retail Sales Analysis Dashboard
 
-🩺 Diabetes Prediction System
-
 🧳 Smart Suitcase System
 
 ---
