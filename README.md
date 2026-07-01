@@ -68,5 +68,5 @@ Data Analytics, Machine Learning, and AI Applications.
 
 ## 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn:https://www.linkedin.com/in/shreyas-surve-b6b27a347
 - Email: shreyassurve2004@gmail.com
