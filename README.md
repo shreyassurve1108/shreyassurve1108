@@ -76,8 +76,7 @@
 
 🔗 [View GitHub Repository](https://github.com/shreyassurve1108/Olist-Ecommerce-Performance-Analytics)
 
-🚀 [Explore Live Dashboard](https://olist-ecommerce-performance-analytics-fvhkjfazfohgnxbw4kqpq.streamlit.app/)
-
+🚀 [Explore Live Dashboard](https://olist-ecommerce-performance-analytics-fvhikfjazfohgnxbw4kqpq.streamlit.app/)
 ### 🤖 Jarvis AI Assistant
 
 **Python | Google Gemini API | SQLite | Tkinter**
